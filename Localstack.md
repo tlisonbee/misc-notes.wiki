@@ -1,5 +1,6 @@
 
 ### Any AWS Creds will be accepted
+
 E.g.
 ```bash
 export AWS_SECRET_ACCESS_KEY=foobar
@@ -9,4 +10,10 @@ Or
 ```java
 import cloud.localstack.TestUtils;
 TestUtils.getCredentialsProvider()
+```
+
+### TMPDIR
+
+```bash
+export TMPDIR=/private$TMPDIR
 ```
