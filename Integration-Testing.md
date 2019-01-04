@@ -1,0 +1,3 @@
+```
+testLogging.showStandardStreams = true
+```
