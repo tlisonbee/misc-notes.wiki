@@ -1,6 +1,10 @@
 
 
-### Simplest Docker Test
+### Simple Docker Tests
+
+```bash
+docker run hello-world
+```
 
 ```bash
 docker run -d -p 8081:80 nginx:alpine
