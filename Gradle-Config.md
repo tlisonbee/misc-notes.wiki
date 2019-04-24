@@ -24,6 +24,13 @@ idea {
 testLogging.showStandardStreams = true
 ```
 
+### Java Compatibility
+
+```
+sourceCompatibility = 1.8
+targetCompatibility = 1.8
+```
+
 ### Repositories
 
 ```
