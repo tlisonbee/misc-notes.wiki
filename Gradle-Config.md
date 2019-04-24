@@ -23,3 +23,24 @@ idea {
 ```
 testLogging.showStandardStreams = true
 ```
+
+### Repositories
+
+```
+repositories {
+    // Use -PuseMavenLocal=true to enable
+    if (project.hasProperty("useMavenLocal")) {
+        mavenLocal()
+    }
+
+    mavenCentral()
+    jcenter()
+    maven {
+        credentials {
+            username ''
+            password ''
+        }
+        url ''
+    }
+}
+```
