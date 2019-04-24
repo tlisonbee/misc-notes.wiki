@@ -19,3 +19,7 @@ idea {
 ```
 
 ### Integration Testing
+
+```
+testLogging.showStandardStreams = true
+```
