@@ -10,3 +10,10 @@ aws autoscaling describe-auto-scaling-groups \
 --query 'AutoScalingGroups[?Instances.length(@) == `0`].[AutoScalingGroupName]' \
 --output text
 ```
+
+# ASGs by date created
+``` bash
+aws autoscaling describe-auto-scaling-groups \
+--query 'AutoScalingGroups[*].[CreatedTime,AutoScalingGroupName,Instances.length(@)]' \
+--output text | sort
+```
