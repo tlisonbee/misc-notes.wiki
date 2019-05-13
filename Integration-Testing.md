@@ -1,3 +1,0 @@
-```
-testLogging.showStandardStreams = true
-```
