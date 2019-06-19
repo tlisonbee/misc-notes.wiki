@@ -1,3 +1,9 @@
+# Configuring retry in the CLI
+```bash
+aws configure set metadata_service_num_attempts 5
+aws configure set metadata_service_num_attempts 5 --profile profile-name
+```
+More [here](https://docs.aws.amazon.com/cli/latest/reference/configure/).
 
 # ASGs with only 1 AZ but have more than one instance
 ``` bash
