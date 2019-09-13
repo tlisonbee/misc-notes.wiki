@@ -1,7 +1,10 @@
 # Recent RDS Cluster Snapshots
 
 ```bash
-aws rds describe-db-cluster-snapshots --snapshot-type automated  --query 'DBClusterSnapshots[*].[SnapshotCreateTime,DBClusterIdentifier]' --output text | sort -r | head
+aws rds describe-db-cluster-snapshots \
+   --snapshot-type automated \
+   --query 'DBClusterSnapshots[*].[SnapshotCreateTime,DBClusterIdentifier]' \
+   --output text | sort -r | head
 ```
 
 # ASGs with only 1 AZ but have more than one instance
