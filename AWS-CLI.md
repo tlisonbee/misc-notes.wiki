@@ -1,9 +1,8 @@
-# Configuring retry in the CLI
+# Recent RDS Cluster Snapshots
+
 ```bash
-aws configure set metadata_service_num_attempts 5
-aws configure set metadata_service_num_attempts 5 --profile profile-name
+aws rds describe-db-cluster-snapshots --snapshot-type automated  --query 'DBClusterSnapshots[*].[SnapshotCreateTime,DBClusterIdentifier]' --output text | sort -r | head
 ```
-More [here](https://docs.aws.amazon.com/cli/latest/reference/configure/).
 
 # ASGs with only 1 AZ but have more than one instance
 ``` bash
