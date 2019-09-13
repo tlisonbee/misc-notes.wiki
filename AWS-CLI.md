@@ -1,3 +1,12 @@
+
+# RDS Cluster Backup Setup
+
+```bash
+aws rds describe-db-clusters \
+--query 'DBClusters[*].[DBClusterIdentifier,EarliestRestorableTime,LatestRestorableTime,BackupRetentionPeriod,PreferredBackupWindow]' \
+--output text
+```
+
 # Recent RDS Cluster Snapshots
 
 ```bash
